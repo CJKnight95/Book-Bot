@@ -20,8 +20,12 @@ def main() -> None:
     print_report(book_path, num_words, chars_sorted_list)
 
 def get_book_text(file_path: str) -> str:
-    with open(file_path) as f:
-       return f.read()
+    try:
+        with open(file_path) as f:
+            return f.read()
+    except FileNotFoundError:
+        print(f"Error: file not found: {file_path}")
+        sys.exit(1)
 
 def print_report(book_path: str, num_words: int, chars_sorted_list: list[tuple[str, int]]
 ) -> None:
@@ -35,4 +39,5 @@ def print_report(book_path: str, num_words: int, chars_sorted_list: list[tuple[s
             print(f"{char}: {count}")
     print("============= END ===============")
 
-main()
+if __name__ == "__main__":
+    main()
