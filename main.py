@@ -32,11 +32,11 @@ def print_report(book_path: str, num_words: int, chars_sorted_list: list[tuple[s
     print("============ BOOKBOT ============")
     print(f"Analyzing book found at {book_path}...")
     print("----------- Word Count ----------")
-    print(f"Found {num_words} total words")
+    print(f"Found {num_words:,} total words")
     print("--------- Character Count -------")
     for char, count in chars_sorted_list:
         if char.isalpha():
-            print(f"{char}: {count}")
+            print(f"{char}: {count:,}")
     print("============= END ===============")
 
 if __name__ == "__main__":

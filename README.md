@@ -25,11 +25,11 @@ python3 main.py books/frankenstein.txt
 ============ BOOKBOT ============
 Analyzing book found at books/frankenstein.txt...
 ----------- Word Count ----------
-Found 75767 total words
+Found 75,767 total words
 --------- Character Count -------
-e: 44538
-t: 29493
-a: 25894
+e: 44,538
+t: 29,493
+a: 25,894
 ...
 ============= END ===============
 ```
